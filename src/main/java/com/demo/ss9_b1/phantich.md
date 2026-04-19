@@ -1,0 +1,2 @@
+1. Giỏ hàng bị "mất trí nhớ":
+   Nguyên nhân: HttpServletRequest cho dữ liệu giỏ hàng là lỗi thiết kế phạm vi. HttpSession là công cụ bắt buộc cho các nhu cầu cần ghi nhớ dữ liệu người dùng qua nhiều trang.
